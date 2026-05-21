@@ -1,0 +1,64 @@
+body {
+    animation: colorchange 4s infinite alternate;
+    font-family: 'Times New Roman';
+}
+
+@keyframes colorchange {
+  0%   { background-color: #ffc6ff; }
+  25%  { background-color: #ffd6a5; }
+  50%  { background-color: #fdffb6; }
+  75%  { background-color: #caffbf; }
+  100% { background-color: #bdb2ff; }
+}
+
+.face {
+    width: 450px;
+    background-color: white;
+    padding: 20px;
+    margin: 30px auto;
+    border: 2px solid gray;
+}
+
+#Output {
+    width: 95%;
+    height: 60px;
+    font-size: 30px;
+    margin-bottom: 15px;
+    background-color: white;
+}
+
+table {
+    width: 100%;
+    border-spacing: 10px;
+}
+
+button {
+    width: 90px;
+    height: 60px;
+    font-size: 28px;
+    background-color: #dcdcdc;
+    border: 1px solid gray;
+    color: #444;
+    cursor: pointer;
+
+}
+
+.operator {
+  color: #333;
+  background-color: darkgrey;
+  font-weight: bold;
+}
+
+button:hover {
+    background-color: rgb(138, 135, 135);
+}
+
+.equalButton {
+    height: 330px;
+    background-color: blue;
+    color: white;
+}
+
+.equalButton:hover {
+    background-color: rgb(4, 35, 128);
+}

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <title>CMP 128.CN01 Calc</title>
+
+    <meta charset="UTF-8">
+
+    <meta name="Jezrel Angelo" content="CMP128.P2">
+
+    <link rel="stylesheet" href="./styles.css">
+
+    <script src="./script.js"></script>
+
+</head>
+
+</body>
+
+<div class="face">
+    <input type="text" id="Output">
+
+        <table>
+
+            <tr>
+                <td><button class="operator" onclick="tapInput('+')">+</button></td>
+                <td><button class="operator" onclick="tapInput('-')">-</button></td>
+                <td><button class="operator" onclick="tapInput('*')">x</button></td>
+                <td><button class="operator" onclick="tapInput('/')">÷</button></td>
+            </tr>
+
+            <tr>
+                <td><button onclick="tapInput('7')">7</button></td>
+                <td><button onclick="tapInput('8')">8</button></td>
+                <td><button onclick="tapInput('9')">9</button></td>
+                <td rowspan="4">
+                    <button class="equalButton" onclick="calculate()">=</button>
+                </td>
+            </tr>
+
+            <tr>
+                <td><button onclick="tapInput('4')">4</button></td>
+                <td><button onclick="tapInput('5')">5</button></td>
+                <td><button onclick="tapInput('6')">6</button></td>
+            </tr>
+
+            <tr>
+                <td><button onclick="tapInput('1')">1</button></td>
+                <td><button onclick="tapInput('2')">2</button></td>
+                <td><button onclick="tapInput('3')">3</button></td>
+            </tr>
+
+            <tr>
+                <td><button onclick="tapInput('0')">0</button></td>
+                <td><button onclick="tapInput('.')">.</button></td>
+                <td><button onclick="clearScreen()">C</button></td>
+            </tr>
+
+        </table>
+
+</div>
+
+</body>
+
+</html>
